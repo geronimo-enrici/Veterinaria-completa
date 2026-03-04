@@ -154,7 +154,7 @@ public class MascotasController : ControllerBase
     [HttpGet("generar-descripcion")]
     public async Task<IActionResult> GetDescripcionIA(string nombre, string raza)
     {
-        string apiKey = "AIzaSyAKjwGtR8U604cqnLYK5wv2M6MzHeZhzWA";
+        string apiKey = "";
         string url = $"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={apiKey}";
 
         var prompt = $"Escribe una descripción corta,(máximo 50 palabras) para un perro llamado {nombre} de raza {raza}, apuntalo a su raza y forma de ser";
